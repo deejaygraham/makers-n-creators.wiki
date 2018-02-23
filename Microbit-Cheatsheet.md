@@ -1,6 +1,3 @@
-# BBC micro:bit Cheatsheet
-
-
 ## Import 
 
 Always, always, always:
