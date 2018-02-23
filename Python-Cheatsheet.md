@@ -1,5 +1,3 @@
-## Python Cheatsheet
-
 Basic syntax clues for the most common scenarios in Python
 
 ## Whitespace Matters !
