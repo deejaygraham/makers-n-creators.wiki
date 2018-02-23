@@ -35,7 +35,6 @@ From a terminal, type *minecraft-pi* or run it from the desktop menu under Games
 Leave Minecraft running in it's own window and open a text editor (or the Python's
 IDLE editor).
 
-See the [api cheatsheet](minecraft-api.cheatsheet.md) for examples and details of
-the calls.
+See the [[Minecraft API Cheatsheet|Minecraft-API-Cheatsheet]] for examples and details of the calls.
 
 Write code in the editor, save it and run it from LXTerminal.
