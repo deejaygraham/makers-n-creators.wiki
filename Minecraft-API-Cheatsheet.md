@@ -1,5 +1,3 @@
-## Minecraft API
-
 Minecraft on the raspberry pi has an API built into it which we can use to automate lots of tasks from Python. You need to start Minecraft first, then open a terminal window and run scripts from there
 
 
