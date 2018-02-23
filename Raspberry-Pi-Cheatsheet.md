@@ -1,5 +1,3 @@
-## Raspberry PI Cheatsheet
-
 Raspberry Pi needs a power adapter, monitor with HDMI connection (or an adapter for VGA), keyboard and mouse.
 
 Connect it all up and connect power last. The Pi will boot automatically and stop after a minute or so
