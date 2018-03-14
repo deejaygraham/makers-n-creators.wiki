@@ -1,31 +1,40 @@
+### Getting Started on the Pi
+
 Raspberry Pi needs a power adapter, monitor with HDMI connection (or an adapter for VGA), keyboard and mouse.
 
 Connect it all up and connect power last. The Pi will boot automatically and stop after a minute or so
 at an admin login prompt.
 
-Type in the default user admin name (*pi*) and the password (*raspberry*). Note that
+Type in the default user admin name (`pi`) and the password (`raspberry`). Note that
 the password field does not show any feedback, it doesn't move the cursor or show
 stars for each character like you would see on Windows.
 
-Once logged in, if XWindows doesn't start automatically, you can type *startx* to
+Once logged in, if XWindows doesn't start automatically, you can type `startx` to
 boot the windowing system.
 
-
-### Starting Minecraft
+### Starting Minecraft
 
 From a terminal, type *minecraft-pi* or run it from the desktop menu under Games.
 
-| Key	| Action |
----------------
-| W	| Forward |
-| A	| Left |
-| S	| Backward |  
-| D	| Right |
-| E	| Inventory |
-| Space |	Jump |
-| Double Space |	Fly / Fall |
-| Esc	| Pause / Game menu |
-| Tab	| Release mouse cursor |
+Here is a list of keyboard commands to move about in the world:
+
+W => Go Forward
+
+A => Move Left
+
+S => Move Back
+  
+D => Move Right
+
+E => Show Inventory
+
+Spacebar => Jump
+
+Double Spacebar => Fly / Fall
+
+Esc => Pause / Game menu
+
+Tab => Release mouse cursor
 
 
 ### Scripting Minecraft
