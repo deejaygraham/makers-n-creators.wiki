@@ -1,15 +1,34 @@
-3 Months Before
+### 2 Months Before
 
-2 Months Before
+- Call for volunteers (aim for 3 x per day)
 
-1 Month Before
+### 1 Month Before
 
-2 Weeks Before
+- All volunteers have holiday or leave agreed by line manager
+- Review course content
 
-1 Week Before 
 
-The Day Before
+### 2 Weeks Before
 
-On the day
+### 1 Week Before 
 
-After the Event 
+- All volunteers have event T-shirts
+
+### The Day Before
+
+### On the day or for each day
+
+- Projector works
+- Presentation slides
+- Hardware required
+- Tables and chairs laid out
+- Enough power connectors
+- Spare chargers
+- Spare mice
+
+
+### After the Event 
+
+- Collect feedback forms
+- Repack equipment
+- Present back to colleagues?
